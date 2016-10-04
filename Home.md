@@ -16,3 +16,20 @@ Welcome to the sim21ps wiki!
 - [ ] Read `structuring your project` in the book 'The hitchhiker's guide to python'
 - [ ] Try to solve the sub-pixel rendering problem
 - [ ] Read the papers on AGN, try to make your own classifications 
+
+## Angular diameter distance (2016/10/04)
+It is defined in terms of an objects physical size, x, and $\theta$ the angular size of the object as viewed from the observer (e.g. earth). The angular diameter distance gets smaller with increasing redshift.[1](https://en.wikipedia.org/wiki/Angular_diameter_distance).
+
+To get x under ($\theta$,z), `d_A` should be generated. Thus, the Lambda-CDM model is introduced, which can be calculated by the cosmology module in astropy package.
+
+````python
+from astropy.cosmology import FlatLambdaCDM
+# Hubble constant at z = 0    
+H0 = 71.0 # [km/s/Mpc]
+# Total matter density
+Om0 = 0.27
+# dA at z
+dA = FlatLambdaCDM(H0,Om0)
+# Real object scalar x
+x = dA/theta
+````
