@@ -33,3 +33,8 @@ dA = FlatLambdaCDM(H0,Om0)
 # Real object scalar x
 x = dA/theta
 ````
+
+## Some problems should be solved (2016/10/05)
+- [ ] basic_params, the mapping between object scale and pixel
+- [ ] pyDraw, a __main__ function should be added
+- [ ] conf.spec should be added.
