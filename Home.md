@@ -38,3 +38,7 @@ x = dA/theta
 - [ ] basic_params, the mapping between object scale and pixel
 - [ ] pyDraw, a __main__ function should be added
 - [ ] conf.spec should be added.
+
+## Works today (2016/10/07)
+- [ ] Read the healpix paper and understand the mapping mechanism. (Ref: [healpy](http://healpy.readthedocs.io/en/latest/))
+- [ ] Understand the nyquist sampling theorem on two dimensional situation.
